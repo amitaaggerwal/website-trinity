@@ -159,8 +159,8 @@ input:focus{border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(-
 .tkst{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;align-self:flex-start}
 .tk.st-published{background:color-mix(in srgb,var(--greenbg) 70%,var(--card))}
 .tk.st-published .tkst{background:var(--green);color:#fff}.tk.st-in-progress .tkst{background:var(--bluebg);color:var(--blue)}.tk.st-up-for-review .tkst{background:var(--amberbg);color:var(--amber)}
-.p-TL{--pc:var(--pTL);--pbg:var(--pTLbg)}.p-PA{--pc:var(--pPA);--pbg:var(--pPAbg)}.p-CP{--pc:var(--pCP);--pbg:var(--pCPbg)}.p-CU{--pc:var(--pCU);--pbg:var(--pCUbg)}.p-HI{--pc:var(--pHI);--pbg:var(--pHIbg)}
-.lgp.p-TL,.lgp.p-PA,.lgp.p-CP,.lgp.p-CU,.lgp.p-HI{color:var(--pc);background:var(--pbg)}
+.p-TL{--pc:var(--pTL);--pbg:var(--pTLbg)}.p-PA{--pc:var(--pPA);--pbg:var(--pPAbg)}.p-CP{--pc:var(--pCP);--pbg:var(--pCPbg)}.p-CU{--pc:var(--pCU);--pbg:var(--pCUbg)}.p-CN{--pc:light-dark(#c92a2a,#ff8080);--pbg:light-dark(#ffe9e9,#3d1616)}.p-HI{--pc:var(--pHI);--pbg:var(--pHIbg)}
+.lgp.p-TL,.lgp.p-PA,.lgp.p-CP,.lgp.p-CU,.lgp.p-CN,.lgp.p-HI{color:var(--pc);background:var(--pbg)}
 .or2{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;color:var(--ink3);letter-spacing:.1em}.or2::before,.or2::after{content:"";flex:1;height:1px;background:var(--line2)}
 /* expanded task */
 .xp{position:absolute;top:44px;left:8px;width:min(540px,94vw);z-index:6;padding:20px 22px;border-top:6px solid var(--pc);box-shadow:0 18px 50px rgba(16,16,20,.22);display:flex;flex-direction:column;gap:12px}
@@ -183,11 +183,17 @@ input:focus{border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(-
 @media(max-width:900px){.grid2{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}.row{grid-template-columns:28px 40px minmax(0,1fr) auto;gap:12px;padding:12px 14px}.row .btn{grid-column:1/-1}.pn{font-size:28px}.pts{min-width:0}.cell{min-height:60px;padding:5px}.cg{gap:5px}.cc{display:none}.cal{padding:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.helpbtn{position:fixed;right:20px;bottom:20px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:#d92d20;color:#fff;font-weight:800;font-size:16px;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(217,45,32,.35)}.helpbtn span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:#d92d20;font-size:14px}.helpbtn:hover{background:#b42318}.helpbtn:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #d92d20}
+body:has(.xp) .helpbtn{right:calc(min(560px,42vw) + 20px)}@media(max-width:760px){body:has(.xp) .helpbtn{right:16px;bottom:88px}}
+.helpbtn{border:0;cursor:pointer}.helpp{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);z-index:70;background:var(--card);border-left:6px solid #d92d20;box-shadow:-18px 0 50px rgba(16,16,20,.18);overflow-y:auto;padding:34px 34px 48px}.helpp .x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:10px;border:0;background:var(--soft);font-size:20px;cursor:pointer}.helpp .hey{color:#d92d20;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;margin:0 0 6px}.helpp h2{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0 0 14px}.hlead{font-size:17px;line-height:1.55;margin:0 0 6px}.helpp .muted{margin:0 0 22px}.hq{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--line)}.hn{font-size:22px;font-weight:800;color:#d92d20;font-variant-numeric:tabular-nums;line-height:1.2}.hq h3{font-size:17px;font-weight:750;margin:0 0 6px;letter-spacing:-.01em}.hq p,.hq li{font-size:15px;line-height:1.55;color:var(--ink2);margin:0 0 6px}.hq ul,.hq ol{margin:4px 0 8px;padding-left:20px}.hkick{display:inline-block;background:#fde8e6;color:#b42318!important;font-weight:800;padding:4px 12px;border-radius:999px}.hnote{border-left:3px solid var(--goldline);padding-left:10px;font-style:italic}.hend{margin-top:10px;padding:22px;border-radius:16px;background:var(--goldbg);border:1px solid var(--goldline);text-align:center}.hend p{margin:4px 0;color:var(--ink2)}.hbig{font-size:19px;font-weight:800;color:var(--ink)!important;letter-spacing:-.01em}body.help-open .helpbtn{right:calc(min(560px,100vw) + 20px)}@media(max-width:760px){body.help-open .helpbtn{display:none}}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <div class="toast" id="toast"></div>
+<button class="helpbtn" id="helpbtn" type="button" aria-controls="helpp" aria-expanded="false"><span aria-hidden="true">?</span> Help</button>
+<aside class="helpp" id="helpp" role="dialog" aria-label="Help" hidden><button class="x" id="helpx" aria-label="Close help">×</button><p class="eyebrow hey">Help</p><h2>How the leaderboard works</h2><p class="hlead">This is your space to discover content ideas, build your individual voice, track your progress and, together, build a stronger InsightAI brand.</p><p class="muted">Here's everything you need to know to get started.</p><section class="hq"><span class="hn">01</span><div><h3>Can everyone see my profile and progress?</h3><p>Yes! Everyone can view everyone else's profiles, rankings and progress. No secrets here. We are one team, after all.</p></div></section><section class="hq"><span class="hn">02</span><div><h3>How are the leaderboard rankings decided?</h3><p>For now, the leaderboard is arranged alphabetically. As you complete your brand tasks and earn points, the rankings will evolve. What happens to those rankings from here is up to you.</p></div></section><section class="hq"><span class="hn">03</span><div><h3>Where do I find my brand tasks?</h3><p>Click on <b>View profile</b> against your name. You'll find your first sprint of brand tasks assigned for this week.</p></div></section><section class="hq"><span class="hn">04</span><div><h3>Do I have to complete both posts assigned for the day?</h3><p>No. Every day, you'll have two social media post options. You can choose whichever one resonates with you more.</p><p>Click on any post to discover:</p><ul><li>The content brief and direction.</li><li>Key points to keep in mind.</li><li>Why we are doing this particular post.</li><li>The points you earn for completing it.</li></ul><p class="hnote">Remember, the brief is your starting point, not a script. Bring your own voice to it.</p></div></section><section class="hq"><span class="hn">05</span><div><h3>I've published my post. How do I earn points?</h3><p class="hkick">Post. Submit. Score.</p><p>Once your post is live on LinkedIn:</p><ol><li>Click on <b>Submit</b> against the respective task.</li><li>Paste the link to your published post.</li><li>Confirm your submission.</li></ol><p>If the task carries 20 points, that's 20 points added to your score!</p></div></section><section class="hq"><span class="hn">06</span><div><h3>What if I accidentally submit the wrong link?</h3><p>No drama. Simply click <b>Unsubmit</b> and submit the correct one.</p></div></section><section class="hq"><span class="hn">07</span><div><h3>What if I like both post ideas?</h3><p>Brilliant! You can complete one today and reschedule the other to a date of your choice.</p></div></section><section class="hq"><span class="hn">08</span><div><h3>What happens to the post I don't choose?</h3><p>If you leave the other post untouched, it will automatically move one week ahead. Good ideas don't have to go to waste.</p></div></section><footer class="hend"><p>A little friendly competition never hurt a brand.</p><p class="hbig">Let's compete individually, and compound collectively.</p><p>See you on the leaderboard!</p></footer></aside>
+<script>{const b=document.getElementById("helpbtn"),p=document.getElementById("helpp"),set=o=>{p.hidden=!o;b.setAttribute("aria-expanded",o);document.body.classList.toggle("help-open",o);if(o)p.focus()};p.tabIndex=-1;b.onclick=()=>set(p.hidden);document.getElementById("helpx").onclick=()=>{set(false);b.focus()};document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!p.hidden){e.stopImmediatePropagation();set(false);b.focus()}},true)}</script>
 <script>
 {
 const TODAY=(()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`})();
@@ -205,22 +211,25 @@ const PEOPLE=[
  ["SJ","Sayali Junagade - Product Designer","https://www.linkedin.com/in/sayalivnj/"],
 ].map(([k,opt,li])=>{const [full,...t]=opt.split(" - ");return {k,opt,full,title:t.join(" - "),li,slug:opt.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}});
 const FMT={T:"Text",I:"Image",C:"Carousel",P:"Poll",V:"Video",D:"Document"};
-const PIL={TL:"Thought leadership",PA:"Product awareness",CP:"Customer proof",CU:"Culture",HI:"Hiring"};
+const PIL={TL:"Thought leadership",PA:"Product awareness",CP:"Customer proof",CU:"Culture",HI:"Hiring",CN:"Company News"};
 const SUB={HT:"How-to or explainer",BS:"Behind the scenes",CS:"Customer story or use case",KM:"KPI or milestone",IO:"Industry opinion or hot take",TC:"Team culture story",EV:"Event",LL:"Lesson learned or failure",PW:"Personal win",BP:"Building in public"};
 const byKey=Object.fromEntries(PEOPLE.map(p=>[p.k,p]));
-// Live data comes from the Cloudflare Worker. Put your Worker address here (keep /api at the end).
+// Live data comes from the Cloudflare Worker. Keep this line exactly as it is in your current file.
 const API='https://leaderboard-api.amitaaggerwal10.workers.dev/api';
 const byOpt=Object.fromEntries(PEOPLE.map(p=>[p.opt,p])),PK=Object.fromEntries(Object.entries(PIL).map(([k,v])=>[v,k])),BR={};
 let tasks=[],REFRESHED='',PASS='';try{PASS=sessionStorage.getItem('lb-pass')||''}catch(e){}
 async function api(path,body){const r=await fetch(API+path,{method:body?'POST':'GET',headers:{'X-Pass':PASS,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||('Error '+r.status));return j}
-async function load(){const d=await api('/tasks');REFRESHED=d.refreshed;tasks=d.tasks.filter(t=>byOpt[t.person]).map(t=>({...t,pk:PK[t.pillar]||'TL',brief:BR[t.id]||null}));overdue()}
-const sync=(p,b)=>api(p,b).catch(e=>{toast('Could not save: '+esc(e.message));load().then(route)});
+async function load(){const d=await api('/tasks');REFRESHED=d.refreshed;tasks=d.tasks.filter(t=>byOpt[t.person]).map(t=>({...t,type:t.type||'Social media post',pk:PK[t.pillar]||'TL',brief:BR[t.id]||null}));overdue()}
+const sync=(p,b)=>api(p,b).then(()=>load()).then(()=>{if(!view.open)route()}).catch(e=>{toast('Could not save: '+esc(e.message));load().then(route)});
 const addDays=(iso,n)=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 // A task whose day passed without being published moves to the same weekday a week later (same person).
 const overdue=()=>tasks.forEach(t=>{if(t.status==='Published')return;while(t.due<TODAY)t.due=addDays(t.due,7);if(t.status==='Overdue')t.status='Assigned'});
 overdue();
 // Each day is either/or: once one task is published, the others on that day move a week later.
-const bumpSiblings=t=>tasks.filter(o=>o!==t&&o.person===t.person&&o.due===t.due&&o.status!=='Published').map(o=>{o.due=addDays(o.due,7);return o});
+const bumpSiblings=t=>tasks.filter(o=>o!==t&&o.person===t.person&&o.due===t.due&&o.status!=='Published').map(o=>{o.due=addDays(o.due,7);o.bumpedBy=t.id;return o});
+// Submit takes a LinkedIn link for social posts, any https link for web pages, and a Google Docs link for everything else.
+const LINK={'Social media post':['your LinkedIn post','https://www.linkedin.com/posts/…',h=>/(^|\.)linkedin\.com$/i.test(h)||h==='lnkd.in'],'Web page':['the web page','https://…',h=>!!h]};
+const linkRule=t=>LINK[t.type]||['your Google Doc','https://docs.google.com/document/…',h=>h==='docs.google.com'];
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sc=s=>'s-'+s.toLowerCase().replace(/\s+/g,'-');
@@ -310,9 +319,9 @@ function taskCard(t,right){
   <div class="acts">
   ${pub?`<a class="btn" href="${esc(t.url)}" target="_blank" rel="noreferrer">View post ↗</a><button class="btn ghost" data-a="mode" data-id="${t.id}" data-m="submit">Change link</button><button class="btn ghost" data-a="unsubmit" data-id="${t.id}">Unsubmit</button>`
        :`<button class="btn pri" data-a="mode" data-id="${t.id}" data-m="submit">Submit</button>`}
-  <button class="btn ghost" data-a="mode" data-id="${t.id}" data-m="move">Move date</button>
+  ${pub?'':`<button class="btn ghost" data-a="mode" data-id="${t.id}" data-m="move">Move date</button>`}
   </div>
-  ${view.mode==='submit'?`<form class="form" data-f="submit" data-id="${t.id}"><label for="u-${t.id}">Paste the link to your LinkedIn post</label><div class="r"><input id="u-${t.id}" type="url" placeholder="https://www.linkedin.com/posts/…" value="${esc(pub?t.url:'')}"><button class="btn pri">${pub?'Update':'Submit · +'+t.score}</button></div><p class="err" id="e-${t.id}" hidden></p></form>`:''}
+  ${view.mode==='submit'?`<form class="form" data-f="submit" data-id="${t.id}"><label for="u-${t.id}">Paste the link to ${linkRule(t)[0]}</label><div class="r"><input id="u-${t.id}" type="url" placeholder="${linkRule(t)[1]}" value="${esc(pub?t.url:'')}"><button class="btn pri">${pub?'Update':'Submit · +'+t.score}</button></div><p class="err" id="e-${t.id}" hidden></p></form>`:''}
   ${view.mode==='move'?`<form class="form" data-f="move" data-id="${t.id}"><label for="d-${t.id}">New due date</label><div class="r"><input id="d-${t.id}" type="date" value="${t.due}"><button class="btn pri">Move</button></div></form>`:''}
   </article>`;
 }
@@ -329,7 +338,7 @@ app.addEventListener('click',e=>{
   if(a==='task'){view.open=view.open===id?null:id;view.mode=null;if(view.open&&t&&!BR[id])api('/brief/'+id).then(x=>{BR[id]=x;t.brief=x;if(view.open===id)route()}).catch(()=>{})}
   if(a==='close'){view.open=null;view.mode=null}
   if(a==='mode'){view.mode=view.mode===b.dataset.m?null:b.dataset.m}
-  if(a==='unsubmit'&&t){t.status='In progress';t.pub='';sync('/unsubmit',{id});overdue();toast(`${coins(18)} −${t.score} pts. Back to ${esc(t.status)}.`)}
+  if(a==='unsubmit'&&t){sync('/unsubmit',{id});t.status='Assigned';t.pub='';t.url='';tasks.forEach(o=>{if(o.bumpedBy===t.id&&o.status!=='Published'){o.due=addDays(o.due,-7);o.bumpedBy=null}});overdue();toast(`${coins(18)} −${t.score} pts. Back to ${esc(t.status)}.`)}
   route();
   if(a==='mode'&&view.mode)document.getElementById((view.mode==='submit'?'u-':'d-')+id)?.focus();
 });
@@ -337,7 +346,7 @@ app.addEventListener('submit',e=>{
   const f=e.target.closest('[data-f]');if(!f)return;e.preventDefault();const t=tasks.find(x=>x.id===f.dataset.id);
   if(f.dataset.f==='submit'){
     const v=document.getElementById('u-'+t.id).value.trim();let host='';try{host=new URL(v).hostname}catch(_){}
-    if(!/(^|\.)linkedin\.com$/i.test(host)&&host!=='lnkd.in'){const er=document.getElementById('e-'+t.id);er.textContent='Please paste a LinkedIn post link.';er.hidden=false;return}
+    if(!/^https:/i.test(v)||!linkRule(t)[2](host)){const er=document.getElementById('e-'+t.id);er.textContent='Please paste the link to '+linkRule(t)[0]+'.';er.hidden=false;return}
     const was=t.status==='Published';t.status='Published';t.url=v;if(!was)t.pub=new Date().toISOString();
     if(!was)bumpSiblings(t);sync('/submit',{id:t.id,url:v});
     toast(was?'Link updated.':`${coins(18)} +${t.score} pts`);
